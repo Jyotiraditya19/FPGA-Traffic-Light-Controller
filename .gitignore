@@ -1,0 +1,18 @@
+# Vivado and Xilinx junk
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.nav
+*.lo
+*.xpr
+.Xil/
+project_*/
+*.bit
+*.bin
+
+# ModelSim junk
+work/
+transcript
+vsim.wlf
